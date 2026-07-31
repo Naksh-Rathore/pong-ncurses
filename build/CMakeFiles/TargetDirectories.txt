@@ -1,3 +1,0 @@
-/home/nakshrathore/programming/c/pong-ncurses/build/CMakeFiles/pong.dir
-/home/nakshrathore/programming/c/pong-ncurses/build/CMakeFiles/edit_cache.dir
-/home/nakshrathore/programming/c/pong-ncurses/build/CMakeFiles/rebuild_cache.dir
