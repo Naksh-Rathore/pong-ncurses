@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/pong.dir/link.d CMakeFiles/pong.dir/src/main.c.o -o pong  -lcurses /usr/lib64/libform.so

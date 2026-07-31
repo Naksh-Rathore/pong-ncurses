@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/nakshrathore/programming/c/pong-ncurses/build",
+  "command": "/usr/bin/cc  -I/home/nakshrathore/programming/c/pong-ncurses/src -std=gnu99 -o CMakeFiles/pong.dir/src/main.c.o -c /home/nakshrathore/programming/c/pong-ncurses/src/main.c",
+  "file": "/home/nakshrathore/programming/c/pong-ncurses/src/main.c",
+  "output": "CMakeFiles/pong.dir/src/main.c.o"
+}
+]

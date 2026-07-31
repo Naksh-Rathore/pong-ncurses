@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/PongNCurses.dir/link.d CMakeFiles/PongNCurses.dir/src/main.c.o -o PongNCurses  -lcurses /usr/lib64/libform.so
